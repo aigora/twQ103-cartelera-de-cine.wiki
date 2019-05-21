@@ -71,6 +71,11 @@ Si contestamos "s", como en el ejemplo, nos pedirá que escribamos la crítica y
 
 Foto 10- Crítica y salida de la app
 
+Para terminar con la explicación del funcionamiento de la app, adjuntamos el diagrama de flujo del programa:
+
+![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/Diagrama%20de%20flujo%20CINES%20ETSIDI.png)
+
+Foto 11-Diagrama de flujo
 
 
 Una vez visto cómo funciona la app, vamos a pasar a la explicación del código.
