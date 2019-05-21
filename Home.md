@@ -70,3 +70,22 @@ Si contestamos "s", como en el ejemplo, nos pedirá que escribamos la crítica y
 ![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/10-Cr%C3%ADtica%20y%20salida%20de%20la%20app.png)
 
 Foto 10- Crítica y salida de la app
+
+
+
+Una vez visto cómo funciona la app, vamos a pasar a la explicación del código.
+En primer lugar hemos utilizado estructuras para guardar los datos de los usuarios, las películas, los horarios, las butacas,los menús, los descuentos, las críticas y las reservas, ya que en todos se necesita una subdivisión de los datos (como en el caso de usuarios que son el nombre, la contraseña y el numero de usuario que se registra en el programa). Además, en cada caso creamos dos estructuras (p.ejemplo: `struct Usuarios` y `struct Usuarios`) siempre una en singular y otra en plural, ya que las funciones no pueden devolver vectores. La del singular para meter el vector en la estructura, de esta manera la función podrá devolverlo, y la del plural para al ir leyendo el fichero podamos ir incrementando según el número de filas (explicado posteriormente qué hay en cada fila) y conocer así el número total de datos en el fichero.
+
+
+Por otro lado, las funciones declaradas, que leen los ficheros correspondientes y en algunos casos como el de `criticas.txt`,`reservas.txt`, etc., también las modifican.
+
+La manera de crear los ficheros ha sido, en el caso de usuarios, `películas.txt`, `horarios.txt`, `butacas.txt`, `menus.txt` y `descuentos.txt` ha sido siguiendo esta dinámica.
+
+```Usuarios: id - nombre - contrasena
+Peliculas: id - nombre - precio
+Horarios: id - idPelicula - sala - hora
+Butacas: id - idHorario - fila - butaca - disponible
+Menus: id - nombre - precio
+Descuentos: id - nombre - porcentaje```
+
+De esta manera, el fichero al abrir `usuarios.txt` leerá en cada fila todos los datos para un usuario en ese orden (id=1 - nombre=administrador - contrasena=1234) y lo imprimirá en las variables correspondientes de `struct Usuario`. Eso ocurre con todos los ficheros mencionados anteriormente.
