@@ -37,7 +37,7 @@ Ahora tenemos que seleccionar el número del horario. (Ejemplo: Horario 1: Sala 
 
 Seguidamente, nos aparecen las butacas con sus posiciones (20 o 30 butacas):
 
-![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/Posici%C3%B3n%20butacas.png)
+![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/6-Posici%C3%B3n%20butacas.png)
 
 Foto 6-Posición butacas en la consola
 
@@ -45,7 +45,7 @@ Ahora tendremos que elegir el número de la butaca que queremos para ver la pel�
 
 Una vez elegido todo lo relativo a la película, nos pregunta el tamaño del menú de palomitas y refresco:
 
-![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/Lista%20de%20men%C3%BAs.png)
+![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/7-Lista%20de%20men%C3%BAs.png)
 
 Foto 7-Lista de tamaños de menú en la consola
 
@@ -53,7 +53,7 @@ Elegimos, una vez más por el número de la lista, no por el nombre, y en el cas
 
 Como última selección respecto al tipo de entrada, nos preguntan qué tipo de descuento tenemos. En el caso de que no tengamos ninguno, seleccionamos el descuento 5. Solo podremos elegir un descuento, ya que no son acumulables. En taquilla tendremos que enseñar el documento que verifique que optamos a él.
 
-![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/Lista%20de%20descuentos.png)
+![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/8-Lista%20de%20descuentos.png)
 
 Foto 8-Lista de descuentos en la consola
 
@@ -61,11 +61,12 @@ Elegimos como en todos los casos el número de descuento y en el caso de que no 
 
 Una vez terminadas todas las preguntas a cerca de las entradas, nos aparece por consola los datos de la reserva, tales como nombre del usuario, nombre de la película y su precio inicial, la hora de la película, la fila y la butaca, tamaño del menú y su precio, la suma del precio de todo, el tipo de descuento y, finalmente, el precio final de la reserva. Esto habrá que enseñarlo en taquilla, donde pagaremos y nos confirmarán el número de sala. Seguido nos pregunta si queremos realizar una crítica acerca de la aplicación:
 
-![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/Precio%20final%20y%20pregunta%20cr%C3%ADtica.png)
+![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/9-Datos%20final%20y%20pregunta%20cr%C3%ADtica.png)
 
 Foto 9-Datos reserva y precio final y pregunta sobre crítica en la consola
 
 Si contestamos "s", como en el ejemplo, nos pedirá que escribamos la crítica y al dar a intro nos despedirá de la app. Salimos de la app pulsando ora vez intro. (Ejemplo: "Su selección: s", pulsamos intro y escribimos "La aplicación funciona bien"). En el caso de contestar "n", nos despide directamente.
 
+![](https://github.com/aigora/twQ103-cartelera-de-cine/blob/master/Images/10-Cr%C3%ADtica%20y%20salida%20de%20la%20app.png)
 
 Foto 10- Crítica y salida de la app
