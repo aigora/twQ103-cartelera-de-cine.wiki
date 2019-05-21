@@ -86,6 +86,7 @@ Peliculas: id - nombre - precio
 Horarios: id - idPelicula - sala - hora
 Butacas: id - idHorario - fila - butaca - disponible
 Menus: id - nombre - precio
-Descuentos: id - nombre - porcentaje```
+Descuentos: id - nombre - porcentaje
+```
 
 De esta manera, el fichero al abrir `usuarios.txt` leerá en cada fila todos los datos para un usuario en ese orden (id=1 - nombre=administrador - contrasena=1234) y lo imprimirá en las variables correspondientes de `struct Usuario`. Eso ocurre con todos los ficheros mencionados anteriormente.
